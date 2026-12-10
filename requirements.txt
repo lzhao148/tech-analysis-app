@@ -7,3 +7,12 @@ streamlit-lightweight-charts>=0.1.6
 streamlit-lightweight-charts-ntf
 akshare
 statsmodels
+matplotlib
+
+
+
+
+
+
+
+

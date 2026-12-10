@@ -18,7 +18,7 @@ def get_a_stock_data(symbol: str, start_date: str, end_date: str):
     """通过 akshare 获取 A股日线数据"""
     try:
         import akshare as ak
-        df = ak.stock_zh_a_hist(
+        df = ak.stock_zh_a_hist_em(
             symbol=symbol, period="daily",
             start_date=start_date.replace("-", ""),
             end_date=end_date.replace("-", ""),
